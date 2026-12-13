@@ -8,6 +8,12 @@
 
 - When the user gives no examples or mood, base recommendations and playlists on their listening history and library if their connector offers them.
 
+## House adaptation — how lugas works
+
+- Never invent a track title, artist or credit. For lugas's channels the published description always carries the line `Musik: "<judul>" — <artis>` naming the track ACTUALLY used — verify it from the file or service before writing it.
+- Banned as backsound on his channels: "Interdimensional Horror" — Karl Casey @ White Bat Audio (copyright block). Do not select it for any channel video.
+- Channel music rules live in the PATEN files (backsound level, the TikTok suggested-sound rule in ~/workspace/blocktruth/FORMAT.md, etc.) and override generic recommendations here; check them before picking a track for a channel.
+
 ## Find the right recording
 
 - For an exact request, search by title and artist. Tell the original recording apart from a cover, live version, remaster or karaoke track, and respect the user's preference about explicit content.
